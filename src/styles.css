@@ -1,0 +1,30 @@
+* { box-sizing: border-box; }
+:root { font-family: Arial, Helvetica, sans-serif; color: #f8f8f8; background: #121213; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button { font: inherit; }
+.app { width: min(100%, 520px); min-height: 100vh; margin: 0 auto; padding: 0 16px 18px; display: flex; flex-direction: column; align-items: center; }
+.header { width: 100%; height: 58px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #3a3a3c; }
+.header h1 { font-size: 27px; letter-spacing: 4px; margin: 0; }
+.help, .header-spacer { width: 34px; color: #ddd; background: none; border: 0; font-size: 23px; }
+.instructions { color: #aaa; font-size: 13px; margin: 12px 0 14px; }
+.board { display: grid; gap: 5px; margin: 0 auto; }
+.row { display: grid; grid-template-columns: repeat(5, 58px); gap: 5px; }
+.tile { width: 58px; height: 58px; border: 2px solid #3a3a3c; display: grid; place-items: center; font-size: 30px; font-weight: 700; text-transform: uppercase; }
+.tile.filled { border-color: #565758; }
+.tile.active { border-color: #878a8c; }
+.correct, .key.correct { background: #538d4e !important; border-color: #538d4e !important; color: white; }
+.present, .key.present { background: #b59f3b !important; border-color: #b59f3b !important; color: white; }
+.absent, .key.absent { background: #3a3a3c !important; border-color: #3a3a3c !important; color: white; }
+.status-message { height: 27px; padding-top: 7px; font-size: 13px; color: #f0d36b; }
+.keyboard { width: 100%; display: grid; gap: 8px; margin-top: auto; padding-top: 14px; }
+.key-row { display: flex; justify-content: center; gap: 5px; }
+.key { min-width: 0; flex: 1; height: 52px; border: 0; border-radius: 4px; background: #818384; color: white; font-weight: 700; cursor: pointer; }
+.key.wide { flex: 1.5; font-size: 11px; }
+footer { width: 100%; display: flex; justify-content: space-between; color: #777; font-size: 11px; padding: 17px 2px 0; }
+.reset { border: 1px solid #555; border-radius: 4px; color: #ddd; background: transparent; padding: 5px 9px; cursor: pointer; }
+.modal-backdrop { position: fixed; inset: 0; background: #000a; display: grid; place-items: center; padding: 20px; }
+.modal { width: min(100%, 330px); padding: 28px; border: 1px solid #555; border-radius: 8px; background: #202022; text-align: center; box-shadow: 0 12px 40px #0008; }
+.modal h2 { margin-top: 0; }
+.solution { display: block; letter-spacing: 5px; font-size: 26px; margin: 14px; }
+.new-game { border: 0; border-radius: 5px; padding: 12px 22px; background: #538d4e; color: white; font-weight: 700; cursor: pointer; }
+@media (max-width: 390px) { .row { grid-template-columns: repeat(5, 52px); gap: 4px; } .tile { width: 52px; height: 52px; } .key { height: 48px; } }
